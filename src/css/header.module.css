@@ -1,0 +1,205 @@
+.topBar {
+    background-color: var(--olx-bg);
+    padding: 8px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid var(--olx-light-gray);
+}
+
+.topLink {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--olx-teal);
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+
+.topLink:hover {
+    opacity: 1;
+}
+
+.topLink.active {
+    opacity: 1;
+}
+
+.mainHeader {
+    background-color: var(--olx-white);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 4px -2px rgba(0, 0, 0, 0.05);
+}
+
+.olxLogo img {
+    height: 40px;
+    cursor: pointer;
+}
+
+.locationContainer {
+    width: 250px;
+    position: relative;
+    border: 2px solid var(--olx-teal);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    background: white;
+}
+
+.locationContainer i {
+    color: var(--olx-teal);
+    margin-right: 10px;
+}
+
+.locationInput {
+    border: none;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+}
+
+.searchContainer {
+    flex-grow: 1;
+    display: flex;
+    border: 2px solid var(--olx-teal);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.searchInput {
+    flex-grow: 1;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    outline: none;
+}
+
+.searchBtn {
+    background-color: var(--olx-teal);
+    color: white;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: background-color 0.2s;
+}
+
+.searchBtn:hover {
+    background-color: var(--olx-teal-hover);
+}
+
+.authLinks {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.loginBtn {
+    font-weight: 700;
+    color: var(--olx-teal);
+    cursor: pointer;
+    border-bottom: 2px solid var(--olx-teal);
+    padding-bottom: 2px;
+}
+
+.sellBtn {
+    background: white;
+    border: 5px solid transparent;
+    border-radius: 25px;
+    padding: 5px 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    position: relative;
+    background-clip: padding-box;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Multi-color border effect */
+.sellBtn::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    bottom: -5px;
+    left: -5px;
+    right: -5px;
+    z-index: -1;
+    border-radius: inherit;
+    background: linear-gradient(to right, #23e5db, #ffce32, #3a77ff);
+}
+
+.sellBtn img {
+    width: 14px;
+}
+
+.navRibbon {
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--olx-light-gray);
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.allCats {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.ribbonLink {
+    cursor: pointer;
+}
+
+.ribbonLink:hover {
+    color: #3a77ff;
+}
+
+.bannerSection {
+    padding: 20px 30px;
+    background-color: var(--olx-white);
+}
+
+.bannerSection img {
+    width: 100%;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+@media (max-width: 992px) {
+    .locationContainer {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .mainHeader {
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .searchContainer {
+        width: 100%;
+        order: 3;
+        margin-top: 10px;
+    }
+}

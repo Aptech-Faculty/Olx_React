@@ -1,0 +1,153 @@
+.appPromotion {
+    background-color: var(--olx-bg);
+    padding: 40px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.promoImg {
+    flex: 1;
+    max-width: 400px;
+}
+
+.promoImg img {
+    width: 100%;
+}
+
+.promoContent {
+    flex: 1;
+    border-right: 2px solid #ddd;
+    padding-right: 50px;
+}
+
+.promoContent h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--olx-teal);
+    margin-bottom: 20px;
+}
+
+.promoContent p {
+    font-size: 20px;
+    color: var(--olx-teal);
+}
+
+.promoLinks {
+    flex: 1;
+    padding-left: 50px;
+}
+
+.promoLinks h6 {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.storeBadges {
+    display: flex;
+    gap: 10px;
+}
+
+.storeBadges img {
+    height: 40px;
+    cursor: pointer;
+}
+
+/* Main Footer */
+.mainFooter {
+    background-color: var(--olx-bg);
+    padding: 40px 10%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.footerColumn h6 {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--olx-teal);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.footerColumn ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footerColumn li {
+    font-size: 12px;
+    color: #707070;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.footerColumn li:hover {
+    color: var(--olx-teal);
+}
+
+.socialIcons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.socialIcons img {
+    width: 20px;
+    cursor: pointer;
+}
+
+/* Copyright Bar */
+.copyrightBar {
+    background-color: var(--olx-teal);
+    color: white;
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.copyrightText strong {
+    font-weight: 700;
+}
+
+@media (max-width: 992px) {
+    .appPromotion {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .promoContent {
+        border-right: none;
+        padding-right: 0;
+    }
+
+    .promoLinks {
+        padding-left: 0;
+    }
+
+    .mainFooter {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .mainFooter {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .socialIcons {
+        justify-content: center;
+    }
+
+    .storeBadges {
+        justify-content: center;
+    }
+}
